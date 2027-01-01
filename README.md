@@ -7,11 +7,11 @@ hi c:, blob stops your laptop from charging past 80%, so the battery stays healt
 > [!IMPORTANT]
 > he is **only** for the gigabyte aero x16 1vh. on any other laptop he says no and changes nothing.
 
-**[download TinyCharge](https://github.com/tinyblobs/TinyCharge/releases/latest/download/TinyCharge.zip)** for windows 11.
+**[download TinyCharge](https://github.com/tinyblobs/TinyCharge/releases/latest)** for windows 11.
 
 ### how it works
 
-1. right-click the zip and pick "extract all". put the folder somewhere like documents.
+1. get TinyCharge.zip from there, right-click it and pick "extract all". put the folder somewhere like documents.
 2. open TinyCharge.exe. windows asks if you want to allow it. click yes.
 3. click "stop charging at 80%".
 4. right-click him next to the clock and tick "start with windows". can't see him? click the little ^ arrow down there.
