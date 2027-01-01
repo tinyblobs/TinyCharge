@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="351" viewBox="0 0 320 223" stroke-linecap="round" stroke-linejoin="round">
+<rect x=".5" y=".5" width="319" height="222" rx="10" fill="#2a292f" stroke="#3e3c46"/>
+<g>CHARACTER</g>
+<g fill="#eeedf3" font-family="Open Sans,sans-serif">
+<text x="72" y="27" font-weight="600" font-size="15">TinyCharge</text>
+<text x="72" y="46" fill="#9d9aaa" font-size="12">Plugged in, charging</text>
+<text x="304" y="40" text-anchor="end" fill="#71e59a" font-weight="600" font-size="23">76%</text>
+<g stroke="#71e59a" fill="none">
+<rect x="17" y="75" width="20" height="12" rx="3"/>
+<path stroke-width="2" d="M39 79.5v3"/>
+<path stroke-width="4" d="M20 81h10.64"/>
+<path stroke="#484652" stroke-width="5" d="M50 81H301"/>
+<path stroke-width="5" d="M50 81H240.76"/>
+<circle cx="240.76" cy="81" r="4.5" fill="#f1fff4" stroke="none"/>
+<path stroke="#b8c3c2" stroke-width="1.5" d="M225.7 88v3M250.8 88v3"/>
+<path stroke="#38363f" d="M16 102H304"/>
+<path stroke-width="1.7" d="M26 115.5v11 M22 122.4l4 4.1 4-4.1 M26 154.5v-11 M22 147.6l4-4.1 4 4.1"/>
+</g>
+<g font-size="13"><text x="46" y="125.5">Resume below</text><text x="46" y="153.5">Stop charging at</text></g>
+<g fill="#3a3842"><rect x="200" y="110" width="24" height="22" rx="6"/><rect x="280" y="110" width="24" height="22" rx="6"/><rect x="200" y="138" width="24" height="22" rx="6"/><rect x="280" y="138" width="24" height="22" rx="6"/></g>
+<path stroke="#71e59a" stroke-width="1.7" d="M208 121h8M288 121h8M292 117v8M208 149h8M288 149h8M292 145v8"/>
+<g font-size="15" text-anchor="middle" font-weight="600"><text x="252" y="126">70%</text><text x="252" y="154">80%</text></g>
+<rect x="16" y="174" width="188" height="35" rx="8" fill="#71e59a"/>
+<rect x="213" y="174" width="91" height="35" rx="8" fill="#3a3842"/>
+<g text-anchor="middle" font-size="13"><text x="110" y="196" fill="#183921">Restore original</text><text x="258.5" y="196">Details</text></g>
+</g></svg>

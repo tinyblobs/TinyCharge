@@ -1,0 +1,61 @@
+TinyCharge
+----------
+hi c:, blob stops your laptop from charging past 80%, so the
+battery stays healthy for longer.
+
+
+!!! FIRST, THE ONE SERIOUS PART !!!
+
+He is ONLY for the GIGABYTE AERO X16 1VH. On any other laptop he says no and
+changes nothing.
+
+Okay, serious part over :)
+
+
+HOW IT WORKS
+
+  1. Open TinyCharge.exe. Windows asks if you want to allow it. Click Yes.
+  2. Click "Stop charging at 80%".
+  3. Right-click him next to the clock and tick "Start with Windows".
+     Can't see him? Click the little ^ arrow down there.
+
+That's the whole manual ;-;
+
+Going on a trip? Click "Turn off and charge to 100%".
+
+
+QUESTIONS YOU'LL PROBABLY ASK ME ANYWAY
+
+"I'm already above 80% and it's not going down!"
+  He only stops the charging. He won't drain it for you.
+
+"It's at 75% and not charging!"
+  Normal. The battery doesn't bother with tiny top-ups. Kinda relatable xD
+
+"It says Past 80%, charging!"
+  Fine for a moment after you turn him on. If it still says that after a few
+  minutes, the limit isn't working :(
+
+"Can I use the limit in GiMATE or Gigabyte Control Center too?"
+  Pick one. If you use both, they'll fight.
+
+"I moved the folder and now he doesn't start with Windows!"
+  He's looking for his old house. Open him, right-click him, untick
+  "Start with Windows" and tick it again.
+
+"It says Failed: step 2, code something!"
+  Click "Try again" first. Still there? The step tells you what went wrong:
+    2  Windows wouldn't let him talk to the battery
+    3  he couldn't read the setting (so he changed nothing)
+    4  he couldn't change the setting
+    5  the laptop didn't keep the setting
+
+"How do I get rid of him?"
+  Click "Turn off and charge to 100%" FIRST, or the laptop may keep stopping
+  at 80% without him. Then right-click him, untick "Start with Windows",
+  click Exit and delete the folder. Cold ;(
+
+
+Made for Windows 11.
+
+-dani
